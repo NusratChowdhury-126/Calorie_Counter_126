@@ -1,0 +1,42 @@
+name: dart_project
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+  supabase_flutter: ^1.5.0
+  image_picker: ^0.8.7+5  # latest stable version for Flutter 3.x
+  http: ^1.1.0
+  shared_preferences: ^2.1.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image2.jpg
+    - assets/fav.jpeg
+    - assets/newlogo.jpg
+    - assets/image10.jpg
+    - assets/space.jpg
+    - assets/fruits.jpeg
+    - assets/meats.jpeg
+    - assets/grains.jpeg
+    - assets/fastfood.jpeg
+    - assets/sweets.jpeg
+    - assets/drinks.jpeg
+    - assets/profile_placeholder.jpg
+
